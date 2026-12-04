@@ -50,7 +50,6 @@ flowchart LR
 | Maximum command step | 6 degrees per sample |
 | Nominal maximum command speed | 60 degrees/s |
 
-The settings are simulation design choices, not calibrated hardware specifications. The angle command can be negative or exceed 360 degrees to preserve continuity across the circular boundary.
 
 ### Orientation mapping
 
@@ -58,5 +57,4 @@ The settings are simulation design choices, not calibrated hardware specificatio
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 0° | 45° | 90° | 135° | 180° | 225° | 270° | 315° |
 
-ww.mathworks.com/products/embedded-coder.html)
-- [Espressif — Arduino ESP32 documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
+
